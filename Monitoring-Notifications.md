@@ -1,6 +1,6 @@
 --- needs a review ----
 
-| type code value | Type of change           | type2                 | type3 | Monitoring notification content|
+| type       |                               | type2                 | type3 | Monitoring notification content|
 |------------|-------------------------------|-----------------------|-------|--------------------------------|
 | 100        | Insolvency status             | none                  |       | old and new insolvency status - see [insolvency codes](http://icon.cofacecentraleurope.com/partner/methods/ciccodes.htm#insolvency)
 | 110        | Payment behavior              | none                  |       | old and new payment code: see [payment codes](http://icon.cofacecentraleurope.com/partner/methods/ciccodes.htm#payment)
