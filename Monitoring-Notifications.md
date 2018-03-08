@@ -1,4 +1,4 @@
---- needs a review ----
+--- needs a review, add missing types, move code tables into the wiki ----
 
 | type       |                               | type2                 | type3 | Monitoring notification content|
 |------------|-------------------------------|-----------------------|-------|--------------------------------|
