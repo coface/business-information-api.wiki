@@ -1,0 +1,1 @@
+Describes the Monitoring notifications (type, type2, type3) in detail
