@@ -41,4 +41,10 @@ There can be multiple reason for that.
 - Check on your contract if the product you want is allowed.
 - Check on your contract if the product you want is available for this company.
 ***
-# Monitoring process 
+# Monitoring process
+### I wants to order a product but I can remembers it code.
+There is two ways to retrieve this info.
+1. All the product code are stored in the settings table CC8800. The endpoint /codedvalues/CC8800 will give you all the products of Coface (not only those available for you)
+1. The endpoint /company with the parameter show_available_monitoring_products to = true will tell you which product you can order.
+### I want to monitor a company 
+ 
